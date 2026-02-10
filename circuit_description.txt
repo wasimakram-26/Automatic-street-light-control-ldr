@@ -1,0 +1,7 @@
+LDR Connection:
+- One terminal of LDR connected to 5V
+- Other terminal connected to analog pin A0 and a resistor to ground
+- LED connected to digital pin 9 through a current-limiting resistor
+
+The microcontroller reads analog values from the LDR and controls the light
+based on predefined threshold levels.
